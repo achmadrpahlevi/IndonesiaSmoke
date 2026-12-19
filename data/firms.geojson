@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "generated_utc": "2026-12-19T13:16:23Z",
+    "sources": [
+      "VIIRS_SNPP_NRT",
+      "VIIRS_NOAA20_NRT",
+      "MODIS_NRT"
+    ],
+    "day_range": 2,
+    "count": 1,
+    "min_frp_mw": 50.0,
+    "below_frp_floor": 342,
+    "stale": false,
+    "note": ""
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.2235,
+          -3.3094
+        ]
+      },
+      "properties": {
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "acq_utc": "2026-12-19T05:40Z",
+        "confidence": "n",
+        "frp": 119.67,
+        "brightness": 349.94,
+        "daynight": "D"
+      }
+    }
+  ]
+}
