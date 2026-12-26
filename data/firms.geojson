@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "generated_utc": "2026-12-26T15:18:53Z",
+    "sources": [
+      "VIIRS_SNPP_NRT",
+      "VIIRS_NOAA20_NRT",
+      "MODIS_NRT"
+    ],
+    "day_range": 2,
+    "count": 2,
+    "min_frp_mw": 50.0,
+    "below_frp_floor": 303,
+    "stale": false,
+    "note": ""
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8629,
+          7.3835
+        ]
+      },
+      "properties": {
+        "source": "MODIS_NRT",
+        "satellite": "Aqua",
+        "acq_utc": "2026-12-25T19:34Z",
+        "confidence": "66",
+        "frp": 68.52,
+        "brightness": 309.41,
+        "daynight": "N"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8676,
+          7.3863
+        ]
+      },
+      "properties": {
+        "source": "MODIS_NRT",
+        "satellite": "Aqua",
+        "acq_utc": "2026-12-25T19:34Z",
+        "confidence": "59",
+        "frp": 60.73,
+        "brightness": 308.18,
+        "daynight": "N"
+      }
+    }
+  ]
+}
